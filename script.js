@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Construct mailto link
             const subject = `Portfolio Contact from ${name}`;
             const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${message}`;
-            const mailtoLink = `mailto:arnavkshah1503@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+            const mailtoLink = `mailto:arnavkshah2003@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
 
             window.location.href = mailtoLink;
         });

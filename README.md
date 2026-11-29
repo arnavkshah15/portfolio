@@ -3,7 +3,7 @@
 A modern, "classy" personal portfolio website built with semantic HTML5, modern CSS3 (Glassmorphism, Flexbox/Grid), and Vanilla JavaScript.
 
 ## 🚀 Live Demo
-**[Insert GitHub Pages Link Here]**
+**[https://arnavkshah15.github.io/portfolio/](https://arnavkshah15.github.io/portfolio/)**
 
 ## ✨ Features
 
@@ -62,5 +62,7 @@ portfolio/
 ## 📬 Contact
 
 **Arnav Shah**
--   Email: [arnavkshah1503@gmail.com](mailto:arnavkshah1503@gmail.com)
--   Phone: (+91) 9390328637
+-   Email: [arnavkshah2003@gmail.com](mailto:arnavkshah2003@gmail.com)
+-   Phone: +91 80886 50698
+-   GitHub: [github.com/arnavkshah15](https://github.com/arnavkshah15)
+-   LinkedIn: [linkedin.com/in/arnav-shah-](https://www.linkedin.com/in/arnav-shah-)
